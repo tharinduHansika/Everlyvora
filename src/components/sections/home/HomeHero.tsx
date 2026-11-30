@@ -27,8 +27,7 @@ export function HomeHero() {
         className="-z-20 object-cover object-[35%_center]"
       />
       {/* Readability overlays */}
-      <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-t from-secondary/75 via-secondary/25 to-secondary/30" />
-      <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-r from-secondary/40 to-transparent" />
+      
 
       <div className="container-site flex grow flex-col justify-end pt-[calc(var(--ev-layout-header-height)+3rem)] pb-8 lg:pb-[4.25rem]">
         <div className="grid grid-cols-[minmax(0,1fr)] items-end gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,29rem)] lg:gap-10">

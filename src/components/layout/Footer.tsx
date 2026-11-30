@@ -27,15 +27,15 @@ export function Footer() {
             </p>
 
             <address className="mt-6 not-italic">
-              <p className="max-w-[42rem] text-contact leading-[1.1] tracking-[-0.01em] text-primary">{formatAddress()}</p>
+              <p className="max-w-[42rem] text-contact leading-[1.1] tracking-[-0.01em] text-contact">{formatAddress()}</p>
               <ul className="mt-4 space-y-3 text-contact leading-[1.1] tracking-[-0.01em]">
                 <li>
-                  <a href={telLink()} className="text-primary transition-opacity hover:opacity-80">
+                  <a href={telLink()} className="text-contact transition-opacity hover:opacity-80">
                     {siteConfig.contact.phoneDisplay}
                   </a>
                 </li>
                 <li>
-                  <a href={mailtoLink()} className="break-all text-primary transition-opacity hover:opacity-80">
+                  <a href={mailtoLink()} className="break-all text-contact transition-opacity hover:opacity-80">
                     {siteConfig.contact.email}
                   </a>
                 </li>
