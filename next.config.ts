@@ -9,6 +9,12 @@ const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
 
+  // `npm run dev` only: lets a phone or another computer on your Wi-Fi open the
+  // dev site through the "Network" address (e.g. http://192.168.1.25:3000).
+  // Without it, Next.js blocks the page's JavaScript there, so menus and forms do nothing.
+  // Put your computer's own IP address here (no http://, no port). Has no effect on the live site.
+  allowedDevOrigins: ["192.168.1.25"],
+
   images: {
     // Modern formats are served automatically where the browser supports them.
     formats: ["image/avif", "image/webp"],
